@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Urgent Humanitarian Appeal</title>
+
+  <!-- LINK PREVIEW / SOCIAL MEDIA -->
+
+  <meta property="og:title"
+        content="Urgent Humanitarian Appeal — Help Our Family">
+
+  <meta property="og:description"
+        content="Please help our family survive and reunite again. Every donation, no matter how small, can make a real difference.">
+
+  <meta property="og:image"
+        content="https://i.ibb.co/wrSj6FxC/IMG-20260819-WA0002.jpg">
+
+  <meta property="og:image:secure_url"
+        content="https://i.ibb.co/wrSj6FxC/IMG-20260819-WA0002.jpg">
+
+  <meta property="og:image:type"
+        content="image/jpeg">
+
+  <meta property="og:image:alt"
+        content="A family asking for humanitarian support">
+
+  <meta property="og:url"
+        content="https://gofund.me/b796cc655">
+
+  <meta property="og:type"
+        content="website">
+
+  <!-- Twitter / X Preview -->
+
+  <meta name="twitter:card"
+        content="summary_large_image">
+
+  <meta name="twitter:title"
+        content="Urgent Humanitarian Appeal — Help Our Family">
+
+  <meta name="twitter:description"
+        content="Please help our family survive and reunite again.">
+
+  <meta name="twitter:image"
+        content="https://i.ibb.co/wrSj6FxC/IMG-20260819-WA0002.jpg">
+
+  <meta name="twitter:image:alt"
+        content="A family asking for humanitarian support">
+
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background: #1a1a1a;
+      padding: 18px 10px 30px;
+      font-family: Arial, sans-serif;
+    }
+
+    .content {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    /* PALESTINE FLAGS + PEACE DOVE */
+
+    .peace-header {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin: 5px auto 18px;
+    }
+
+    .side-flag {
+      width: 110px;
+      height: 55px;
+      object-fit: cover;
+      border-radius: 5px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    .dove {
+      font-size: 48px;
+      line-height: 1;
+      display: inline-block;
+      animation: doveFly 1.2s ease-in-out infinite,
+                 doveWing 0.6s ease-in-out infinite;
+      transform-origin: center;
+      filter: drop-shadow(0 3px 4px rgba(0,0,0,0.45));
+    }
+
+    @keyframes doveFly {
+      0% {
+        transform: translateY(3px) rotate(-4deg) scale(1);
+      }
+      25% {
+        transform: translateY(-6px) rotate(4deg) scale(1.06);
+      }
+      50% {
+        transform: translateY(2px) rotate(-3deg) scale(1);
+      }
+      75% {
+        transform: translateY(-6px) rotate(4deg) scale(1.06);
+      }
+      100% {
+        transform: translateY(3px) rotate(-4deg) scale(1);
+      }
+    }
+
+    @keyframes doveWing {
+      0%, 100% {
+        filter: drop-shadow(0 3px 4px rgba(0,0,0,0.45));
+      }
+      50% {
+        filter: drop-shadow(0 1px 7px rgba(255,255,255,0.35));
+      }
+    }
+
+    /* DONATE BUTTON */
+
+    .donate-button {
+      display: block;
+      width: 100%;
+      background: linear-gradient(135deg, #e53935, #c62828);
+      color: white;
+      text-decoration: none;
+      padding: 15px 12px;
+      border-radius: 9px;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 8px 0 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .donate-button:hover {
+      transform: scale(1.02);
+    }
+
+    .donate-button:active {
+      transform: scale(0.97);
+      opacity: 0.9;
+    }
+
+    /* APPEAL TEXT */
+
+    .text-container {
+      color: #fff;
+      margin: 5px 8px 16px;
+    }
+
+    .text-container h2 {
+      font-size: 21px;
+      line-height: 1.4;
+      margin-bottom: 13px;
+      color: #ff7777;
+    }
+
+    .text-container p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #e5e5e5;
+    }
+
+    .text-container strong {
+      color: #ffffff;
+    }
+
+    /* MIDDLE DONATE BUTTON */
+
+    .middle-donate {
+      margin-top: 18px;
+      margin-bottom: 20px;
+    }
+
+    /* IMAGE */
+
+    .image-container {
+      width: 100%;
+      margin: 5px 0 20px;
+    }
+
+    .image-container img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+
+    /* CONTACT */
+
+    .contact-title {
+      color: #ffffff;
+      font-size: 17px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .contact-link {
+      display: block;
+      width: 100%;
+      color: white;
+      text-decoration: none;
+      padding: 13px 12px;
+      border-radius: 9px;
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .contact-link:hover {
+      transform: scale(1.02);
+    }
+
+    .contact-link:active {
+      transform: scale(0.97);
+      opacity: 0.9;
+    }
+
+    .whatsapp {
+      background: #25D366;
+    }
+
+    .instagram {
+      background: #E1306C;
+    }
+
+    .youtube {
+      background: #FF0000;
+    }
+
+    /* BOTTOM DONATE */
+
+    .bottom-donate {
+      margin-top: 12px;
+      margin-bottom: 0;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 380px) {
+      .peace-header {
+        gap: 9px;
+      }
+
+      .side-flag {
+        width: 88px;
+        height: 44px;
+      }
+
+      .dove {
+        font-size: 40px;
+      }
+
+      .text-container h2 {
+        font-size: 19px;
+      }
+
+      .text-container p {
+        font-size: 14px;
+      }
+
+      .donate-button {
+        font-size: 16px;
+      }
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="content">
+
+    <!-- PALESTINE FLAGS + PEACE DOVE -->
+
+    <div class="peace-header">
+
+      <img
+        src="https://flagcdn.com/w320/ps.png"
+        alt="Palestine Flag"
+        class="side-flag"
+      >
+
+      <div class="dove">
+        🕊️
+      </div>
+
+      <img
+        src="https://flagcdn.com/w320/ps.png"
+        alt="Palestine Flag"
+        class="side-flag"
+      >
+
+    </div>
+
+    <!-- DONATE BUTTON - TOP -->
+
+    <a
+      class="donate-button"
+      href="https://gofund.me/b796cc655"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ❤️ DONATE NOW — HELP OUR FAMILY
+    </a>
+
+    <!-- APPEAL TEXT -->
+
+    <div class="text-container">
+
+      <h2>
+        🕊️ A Family Waiting to Be Together Again
+      </h2>
+
+      <p>
+
+        My five children and my wife are stranded in Egypt,
+        while I remain trapped in Gaza.
+
+        We are separated from each other, living through fear,
+        uncertainty and the pain of not knowing when our family
+        can be together again.
+
+        <br><br>
+
+        We lost our home and our source of income,
+        and even meeting our family's basic needs
+        has become a daily struggle.
+
+        <br><br>
+
+        We are not asking for a luxurious life.
+
+        We are asking for safety, survival,
+        and a chance to bring our family together again.
+
+        <br><br>
+
+        <strong>
+          Every donation, no matter how small,
+          can make a real difference to our family.
+          ❤️🇵🇸
+        </strong>
+
+      </p>
+
+    </div>
+
+    <!-- DONATE BUTTON - MIDDLE -->
+
+    <a
+      class="donate-button middle-donate"
+      href="https://gofund.me/b796cc655"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ❤️ GO DIRECTLY TO THE DONATION PAGE
+    </a>
+
+    <!-- MAIN PAGE IMAGE -->
+
+    <div class="image-container">
+
+      <img
+        src="https://f.top4top.io/p_3882rvu6a0.jpg"
+        alt="Humanitarian Appeal"
+      >
+
+    </div>
+
+    <!-- CONTACT -->
+
+    <div class="contact-title">
+      📞 CONTACT US
+    </div>
+
+    <!-- WhatsApp -->
+
+    <a
+      class="contact-link whatsapp"
+      href="https://wa.me/972597101194"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      💬 WhatsApp: 00972 59 710 1194
+    </a>
+
+    <!-- Instagram -->
+
+    <a
+      class="contact-link instagram"
+      href="https://www.instagram.com/small_world_52?igsh=dDFtdnBud290bDQz&igsi=dDFtdnBud290bDQz"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      📷 Follow us on Instagram
+    </a>
+
+    <!-- YouTube -->
+
+    <a
+      class="contact-link youtube"
+      href="https://youtube.com/shorts/UTE_ZzfHduA?si=a1LYpSB0uvMjmJjO"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ▶️ Watch our video on YouTube
+    </a>
+
+    <!-- DONATE BUTTON - BOTTOM -->
+
+    <a
+      class="donate-button bottom-donate"
+      href="https://gofund.me/b796cc655"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      ❤️ DONATE NOW — HELP US REUNITE
+    </a>
+
+  </div>
+
+</body>
+</html>
